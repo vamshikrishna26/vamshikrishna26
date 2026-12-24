@@ -12,7 +12,7 @@
 
   <!-- Typing Tagline -->
   <a href="https://github.com/vamshikrishna26">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=F97316&center=true&vCenter=true&width=720&lines=Backend+%26+Java+Developer+%7C+Spring+Boot+Ecosystem;Python+%7C+Generative+AI+%26+Agentic+AI+Builder;Exploring+ServiceNow+%26+Database+Engineering;Building+Practical+Software+from+Hyderabad%2C+India" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=F97316&center=true&vCenter=true&width=720&lines=ServiceNow+Developer+%26+Administrator+%7C+ITSM+%26+Flow+Designer;Java+%26+Spring+Boot+Developer+%7C+Python+%26+SQL;Generative+AI+%26+Agentic+AI+Builder;Building+Practical+Software+from+Hyderabad%2C+India" alt="Typing SVG" />
   </a>
 
   <br/>
@@ -30,15 +30,12 @@
 
 ## ⚡ About Me
 
-Hi, I'm **Vamshi Krishna Aeddula**, a developer based in **Hyderabad, India**, focused on building practical backend applications with **Java & Spring Boot** and actively expanding into **Python, Generative AI, and Agentic AI**.
+Hi, I'm **Vamshi Krishna Aeddula**, a **ServiceNow Developer & Administrator** and **Java backend developer** based in **Hyderabad, India**, actively expanding into **Python, Generative AI, and Agentic AI**.
 
-- 💻 **Core Focus:** Java backend development (Spring Boot, Spring MVC, Spring JDBC, Hibernate ORM, JPA), relational databases (MySQL), and Python application development.
+- 🎓 **Education:** B.Tech in Computer Science & Engineering — **Malla Reddy Institute of Technology**.
+- 🏢 **ServiceNow Platform:** ITSM (Incident, Problem, Change), Flow Designer, Business Rules, Client Scripts, Script Includes, Catalog Items, Record Producers, Import Sets, Transform Maps, REST API integrations, SLAs, and Reports/Dashboards.
+- 💻 **Core Backend Stack:** Java, Spring Boot, Spring MVC, Spring JDBC, Hibernate ORM, JPA, relational databases (MySQL), and Python.
 - 🤖 **Current Journey:** Diving deep into **Prompt Engineering, LLMs, Embeddings, RAG (Retrieval-Augmented Generation), and Agentic AI** — putting concepts into practice through hands-on Python projects.
-- 🏢 **Platform Focus:** Building skills across **ServiceNow**, SQL, and modern AI-assisted development workflows.
-- 🎯 **Goal:** Build reliable, real-world software and AI-powered applications that solve meaningful problems cleanly and efficiently.
-<!-- Add your education line below when ready, e.g.:
-- 🎓 **Education:** [Your Degree] — [Your Institution] ([Year])
--->
 
 ---
 
@@ -56,7 +53,7 @@ Hi, I'm **Vamshi Krishna Aeddula**, a developer based in **Hyderabad, India**, f
 
 | Category | Technologies |
 | :--- | :--- |
-| **Programming Languages** | ![Java](https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=F97316) ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=F97316) ![SQL](https://img.shields.io/badge/SQL-161b22?style=flat-square&logo=databricks&logoColor=F97316) |
+| **Programming Languages** | ![Java](https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=F97316) ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=F97316) ![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F97316) ![SQL](https://img.shields.io/badge/SQL-161b22?style=flat-square&logo=databricks&logoColor=F97316) |
 | **Frontend Technologies** | ![HTML5](https://img.shields.io/badge/HTML5-161b22?style=flat-square&logo=html5&logoColor=F97316) ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-161b22?style=flat-square&logo=thymeleaf&logoColor=F97316) ![Streamlit](https://img.shields.io/badge/Streamlit-161b22?style=flat-square&logo=streamlit&logoColor=F97316) ![Tkinter](https://img.shields.io/badge/Tkinter-161b22?style=flat-square&logo=python&logoColor=F97316) |
 | **Backend & Frameworks** | ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-161b22?style=flat-square&logo=springboot&logoColor=F97316) ![Spring MVC](https://img.shields.io/badge/Spring%20MVC-161b22?style=flat-square&logo=spring&logoColor=F97316) ![Spring JDBC](https://img.shields.io/badge/Spring%20JDBC-161b22?style=flat-square&logo=spring&logoColor=F97316) ![Hibernate ORM](https://img.shields.io/badge/Hibernate%20ORM-161b22?style=flat-square&logo=hibernate&logoColor=F97316) ![Spring Data JPA](https://img.shields.io/badge/JPA-161b22?style=flat-square&logo=spring&logoColor=F97316) |
 | **Databases** | ![MySQL](https://img.shields.io/badge/MySQL-161b22?style=flat-square&logo=mysql&logoColor=F97316) ![Oracle SQL](https://img.shields.io/badge/Oracle%20SQL-161b22?style=flat-square&logo=oracle&logoColor=F97316) ![Supabase](https://img.shields.io/badge/Supabase-161b22?style=flat-square&logo=supabase&logoColor=F97316) |
@@ -68,7 +65,7 @@ Hi, I'm **Vamshi Krishna Aeddula**, a developer based in **Hyderabad, India**, f
 ## 🌱 Currently Learning
 
 - **Generative AI & Agentic AI:** Prompt Engineering, LLM workflows, Embeddings, Retrieval-Augmented Generation (RAG), and multi-step agent architectures in Python.
-- **Enterprise & Cloud Workflows:** ServiceNow platform fundamentals and automation concepts.
+- **ServiceNow Ecosystem:** Deepening ITSM automation, Flow Designer, Glide scripting, and REST API integrations.
 - **Database Engineering:** Strengthening SQL, relational modeling, and vector/document ingestion pipelines.
 - **Applied AI Projects:** Building domain-specific Python chatbots and ingestion workflows (including **Cricket Guru**, a stateful Streamlit + OpenAI chatbot with chat history persistence and strict domain guardrails).
 
@@ -80,7 +77,7 @@ Hi, I'm **Vamshi Krishna Aeddula**, a developer based in **Hyderabad, India**, f
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/vamshikrishna26/Gen-ai-and-Agentic-ai">🤖 Gen-ai-and-Agentic-ai</a></h3>
-      <p>Hands-on practice repository exploring Generative AI and Agentic AI concepts, workflows, and Python implementations.</p>
+      <p>Hands-on Python practice covering Prompt Engineering, LLMs, Embeddings, RAG, and Agentic AI workflows.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=F97316" alt="Python" />
         <img src="https://img.shields.io/badge/GenAI-161b22?style=flat-square&logo=openai&logoColor=F97316" alt="GenAI" />
@@ -89,7 +86,7 @@ Hi, I'm **Vamshi Krishna Aeddula**, a developer based in **Hyderabad, India**, f
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/vamshikrishna26/Student_Management_System">🎓 Student Management System</a></h3>
-      <p>Web-based student management application built using Spring Boot with server-side rendering via Thymeleaf.</p>
+      <p>Full-stack Student Management System built with Spring Boot and Thymeleaf for server-side rendered CRUD workflows.</p>
       <p>
         <img src="https://img.shields.io/badge/Spring%20Boot-161b22?style=flat-square&logo=springboot&logoColor=F97316" alt="Spring Boot" />
         <img src="https://img.shields.io/badge/Thymeleaf-161b22?style=flat-square&logo=thymeleaf&logoColor=F97316" alt="Thymeleaf" />
@@ -100,7 +97,7 @@ Hi, I'm **Vamshi Krishna Aeddula**, a developer based in **Hyderabad, India**, f
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/vamshikrishna26/SpringBoot">⚙️ SpringBoot (CRUD with JPA)</a></h3>
-      <p>Practical CRUD operations implemented using Spring Boot and Spring Data JPA. One of the most-starred repositories on the profile.</p>
+      <p>Spring Boot REST/CRUD application using Spring Data JPA for clean entity persistence and database operations.</p>
       <p>
         <img src="https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=F97316" alt="Java" />
         <img src="https://img.shields.io/badge/Spring%20Boot-161b22?style=flat-square&logo=springboot&logoColor=F97316" alt="Spring Boot" />
@@ -109,9 +106,10 @@ Hi, I'm **Vamshi Krishna Aeddula**, a developer based in **Hyderabad, India**, f
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/vamshikrishna26/Financial-management-system-main">💼 Financial Management System</a></h3>
-      <p>Java-based repository dedicated to financial management functionality and backend application logic.</p>
+      <p>Java-based financial management application implementing REST API services for deposit, withdrawal, and savings operations.</p>
       <p>
         <img src="https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=F97316" alt="Java" />
+        <img src="https://img.shields.io/badge/Spring%20Boot-161b22?style=flat-square&logo=springboot&logoColor=F97316" alt="Spring Boot" />
       </p>
     </td>
   </tr>
@@ -163,13 +161,15 @@ Hi, I'm **Vamshi Krishna Aeddula**, a developer based in **Hyderabad, India**, f
 
 ## 🏆 Certifications & Achievements
 
-<!-- Keep this section grounded — add only verified certifications and links.
-- **[Certification Name]** — *Issuing Organization* ([Verify Credential](https://...))
--->
-
-- Built **18 public repositories** covering Java backend frameworks (Spring Boot, Spring MVC, Spring JDBC, Hibernate ORM), HTML/Thymeleaf web apps, Python programs, and Generative AI practice.
-- Participated in **Java development internship work** reflected in the [`codsoft`](https://github.com/vamshikrishna26/codsoft) repository.
-- *Verified certifications and credential links can be added here as they are earned.*
+| Certification | Issuer | Credential ID / Year |
+| :--- | :--- | :--- |
+| **Master ServiceNow Admin & Development 2026** | Uday Academy - India | `UC-08a416bf-789e-4621-8c91-cec8b1246177` |
+| **Flows Designer (Micro-Certification)** | ServiceNow | Verified on LinkedIn |
+| **ServiceNow (ITSM)** | Frontlines EduTech (FLM) | Verified on LinkedIn |
+| **Spring MVC, Spring Boot and Rest Controllers** | LearnQuest | `K5B5KYXE3M6C` |
+| **SQL (Basic)** | HackerRank | `59AB5BA1EE66` · Jul 2023 |
+| **Java** | Frontlines EduTech (FLM) | Mar 2023 |
+| **Python for Everybody** | University of Michigan | `CPWRGJD3ZNS2` · Jan 2022 |
 
 ---
 
@@ -189,12 +189,6 @@ Hi, I'm **Vamshi Krishna Aeddula**, a developer based in **Hyderabad, India**, f
   <a href="https://www.instagram.com/v.krshnaa/">
     <img src="https://img.shields.io/badge/Instagram-@v.krshnaa-161b22?style=for-the-badge&logo=instagram&logoColor=F97316&labelColor=0d1117" alt="Instagram" />
   </a>
-
-  <!-- Uncomment and replace placeholder if you add a portfolio website later:
-  <a href="https://YOUR-PORTFOLIO-URL">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-161b22?style=for-the-badge&logo=googlechrome&logoColor=F97316&labelColor=0d1117" alt="Portfolio" />
-  </a>
-  -->
 
 </div>
 
