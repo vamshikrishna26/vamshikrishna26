@@ -5,8 +5,10 @@
 
 <div align="center">
 
-  <!-- Hero Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,60:1c1108,100:f97316&height=175&section=header&text=Vamshi%20Krishna%20Aeddula&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Java%20%7C%20Python%20%7C%20Spring%20Boot%20%7C%20Generative%20%26%20Agentic%20AI&descSize=16&descAlignY=62&descColor=FDBA74" alt="Vamshi Krishna Aeddula Banner" width="100%" />
+  <!-- Hero Banner (self-hosted SVG for instant, reliable loading) -->
+  <img src="./banner.svg" alt="Vamshi Krishna Aeddula Banner" width="100%" />
+
+  <br/>
 
   <!-- Typing Tagline -->
   <a href="https://github.com/vamshikrishna26">
