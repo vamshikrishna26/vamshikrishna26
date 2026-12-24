@@ -175,6 +175,12 @@ Hi, I'm **Vamshi Krishna Aeddula**, a developer based in **Hyderabad, India**, f
 
 <div align="center">
 
+  <a href="https://www.linkedin.com/in/aeddula-vamshi-krishna-/">
+    <img src="https://img.shields.io/badge/LinkedIn-Vamshi%20Krishna-161b22?style=for-the-badge&logo=linkedin&logoColor=F97316&labelColor=0d1117" alt="LinkedIn" />
+  </a>
+  <a href="mailto:vamshikrishna.aeddula@gmail.com">
+    <img src="https://img.shields.io/badge/Email-vamshikrishna.aeddula%40gmail.com-161b22?style=for-the-badge&logo=gmail&logoColor=F97316&labelColor=0d1117" alt="Email" />
+  </a>
   <a href="https://github.com/vamshikrishna26">
     <img src="https://img.shields.io/badge/GitHub-vamshikrishna26-161b22?style=for-the-badge&logo=github&logoColor=F97316&labelColor=0d1117" alt="GitHub" />
   </a>
@@ -182,13 +188,7 @@ Hi, I'm **Vamshi Krishna Aeddula**, a developer based in **Hyderabad, India**, f
     <img src="https://img.shields.io/badge/Instagram-@v.krshnaa-161b22?style=for-the-badge&logo=instagram&logoColor=F97316&labelColor=0d1117" alt="Instagram" />
   </a>
 
-  <!-- Uncomment and replace placeholders with your real links before publishing:
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-161b22?style=for-the-badge&logo=linkedin&logoColor=F97316&labelColor=0d1117" alt="LinkedIn" />
-  </a>
-  <a href="mailto:YOUR-EMAIL@example.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-161b22?style=for-the-badge&logo=gmail&logoColor=F97316&labelColor=0d1117" alt="Email" />
-  </a>
+  <!-- Uncomment and replace placeholder if you add a portfolio website later:
   <a href="https://YOUR-PORTFOLIO-URL">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-161b22?style=for-the-badge&logo=googlechrome&logoColor=F97316&labelColor=0d1117" alt="Portfolio" />
   </a>
